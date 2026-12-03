@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keabetswe | IT Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+
+        </nav>
+    </header>
+
+    
+      <main id="main">
+
+    <button type="button" id="darkModeBtn">
+        Toggle Dark Mode
+    </button>
+
+    
+
+      
+        <section id="home" class="section home">
+
+            <h1>My Experimental Portfolio</h1>
+
+            <h2>Keabetswe Letsholo</h2>
+
+            <p>
+                I am a System Development intern based in Rustenburg.
+                I enjoy building websites and learning how technology
+                can solve everyday problems.
+            </p>
+
+            <p>
+                My goal is to improve my programming skills and become
+                a successful web developer.
+            </p>
+
+        </section>
+<section id="projects">
+    <h2>My Projects</h2>
+
+  
+    <div class="filter-buttons">
+        <button type="button" class="filter-btn" data-category="All">All</button>
+        <button type="button" class="filter-btn" data-category="HTML">HTML</button>
+        <button type="button" class="filter-btn" data-category="CSS">CSS</button>
+    </div>
+
+        
+        
+
+            <section class="projects-grid" id="projectsGrid">
+            </section>
+
+        </section>
+
+    
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required
+                    minlength="2"
+                >
+
+                <label for="email">Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="you@example.com"
+                >
+
+                <label for="topic">Topic</label>
+
+                <select id="topic" name="topic">
+                    <option value="general">General question</option>
+                    <option value="project">Project idea</option>
+                    <option value="feedback">Feedback</option>
+                </select>
+
+                <label for="message">Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                ></textarea>
+<p id="charCount">Characters: 0</p>
+                <button type="submit">Send</button>
+
+            </form>
+
+            <p id="formMessage" role="status"></p>
+
+        </section>
+
+    </main>
+
+    <footer style="text-align: center;">
+        <p>&copy; 2026 Keabetswe Letshol | IT Portfolio</p>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

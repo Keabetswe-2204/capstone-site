@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | IT Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <button type="button" id="darkModeBtn">Toggle Dark Mode</button>
+
+        <section id="contact" class="section">
+            <h1>Contact Me</h1>
+
+            <p>
+                Thank you for visiting my portfolio. You can use
+                the form below to get in touch with me about IT,
+                web development or possible projects.
+            </p>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                    minlength="2"
+                >
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Write your message here"
+                    required
+                ></textarea>
+
+                <p id="charCount">Characters: 0</p>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+            <p id="formMessage" role="status"></p>
+
+            <p>
+                <a style="color: rgb(28, 152, 194);" href="https://www.google.com" target="_blank" rel="noopener noreferrer">
+                    Visit Google
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Keabetswe Letsholo | IT Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
